@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+.pw-browsers/
+.DS_Store
+
+# 构建缓存（首次构建时由 esbuild 生成）
+tools/.cache/
+
+# 无头截图脚本的默认输出目录
+shots/
